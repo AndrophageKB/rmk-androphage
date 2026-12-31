@@ -1,9 +1,8 @@
 [keyboard]
-name = "rmk-androphage"
-product_name = "rmk-androphage"
-vendor_id = 0x4c4b
-product_id = 0x4643
-manufacturer = "RMK"
+name = "Androphage"
+vendor_id = 0xAD20
+product_id = 0xFA6E
+manufacturer = "Androphage Keyboards"
 chip = "nrf52840"
 
 [matrix]
